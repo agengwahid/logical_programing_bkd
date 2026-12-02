@@ -15,7 +15,7 @@ function transformString(str, operation) {
     }
 }
 
-console.log(transformString("Hello World", "uppercase")); // Output: "HELLO WORLD"s
+console.log(transformString("Hello World", "uppercase")); // Output: "HELLO WORLD"
 console.log(transformString("Hello World", "lowercase")); // Output: "hello world"
 console.log(transformString("Hello World", "reverse")); // Output: "dlroW olleH"
 console.log(transformString("Hello World", "duplicateCharacters")); // Output: "HHeelllloo  WWoorrlldd"
